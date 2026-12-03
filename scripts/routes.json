@@ -1,0 +1,21 @@
+{
+  "site": "https://mnzperde.com",
+  "routes": [
+    {"id": "home", "path": "/", "title": "Buca Perde | MNZ Perde – Plise, Zebra, Stor Perde ve Jaluzi İzmir",
+     "description": "Buca'da perdeci arıyorsanız: MNZ Perde, Menderes Mah. Erdem Cd. 167/A. Özel ölçü tül ve fon perde, plise (aynı gün montaj), zebra, stor, ahşap jaluzi ve motorlu perde. Ölçü, imalat ve montaj tek elden. ☎ 0542 306 66 04"},
+    {"id": "galeri", "path": "/son-islerimiz/", "title": "Son İşlerimiz | MNZ Perde Buca – Perde ve Jaluzi Uygulamaları",
+     "description": "MNZ Perde'nin Buca ve İzmir'deki son perde, plise, zebra ve jaluzi uygulamaları – Instagram'dan güncel paylaşımlar."},
+    {"id": "urunler", "path": "/urunler/", "title": "Ürünler | Tül, Fon, Plise, Zebra, Stor Perde ve Jaluzi – MNZ Perde Buca",
+     "description": "Tül ve fon perde, stor, zebra, plise perde, ahşap jaluzi, motorlu perde ve duvar kağıdı. Buca'da özel ölçü imalat ve montaj – MNZ Perde."},
+    {"id": "dene", "path": "/perdenizi-deneyin/", "title": "Perdenizi Deneyin | Online Perde Önizleme – MNZ Perde Buca",
+     "description": "Zebra, stor, plise ve ahşap jaluziyi farklı renklerde deneyin, perdeyi açıp kapatın. Gerçek kumaşı ölçü randevusunda birlikte seçelim."},
+    {"id": "surec", "path": "/nasil-calisiyoruz/", "title": "Nasıl Çalışıyoruz | Ölçü, Tasarım, İmalat, Montaj – MNZ Perde Buca",
+     "description": "Keşif ve ölçü, kumaş seçimi, imalat ve montaj tek ekipten. Özel ölçü plise perdede sabah ölçü, akşam montaj – MNZ Perde Buca."},
+    {"id": "ic-mimari", "path": "/ic-mimari/", "title": "İç Mimari ve Akıllı Ev | MNZ Perde Buca İzmir",
+     "description": "Mimari proje, iç tasarım, duvar kağıdı, döşemelik kumaş ve motorlu perdelerle akıllı ev sistemleri – MNZ Perde, Buca İzmir."},
+    {"id": "buca", "path": "/buca-ve-cevresi/", "title": "Buca ve Çevresi | Hizmet Verdiğimiz Mahalleler – MNZ Perde",
+     "description": "Menderes, Şirinyer, Kuruçeşme, Adatepe, Yıldız, Tınaztepe ve Buca'nın tüm mahalleleri ile Karabağlar, Gaziemir, Bornova ve Konak'a ölçü ve montaj."},
+    {"id": "iletisim", "path": "/iletisim/", "title": "İletişim ve Ölçü Randevusu | MNZ Perde Buca – 0542 306 66 04",
+     "description": "MNZ Perde, Menderes Mah. Erdem Cd. No:167/A, 35370 Buca/İzmir. Pzt–Cmt 08:30–20:30. Ölçü randevusu için arayın ya da WhatsApp'tan yazın."}
+  ]
+}
